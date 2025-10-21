@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Environment
+.env
+
+# Temporary files
+temp/*
+!temp/.gitkeep
+
+# Output
+output/*
+!output/.gitkeep
+
+# Videos
+videos/*
+!videos/.gitkeep
+!videos/README.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+transcription.log
