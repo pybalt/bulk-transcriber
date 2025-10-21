@@ -10,6 +10,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Límites de Gemini Flash API
+GEMINI_MODEL = "gemini-2.5-flash"
 GEMINI_MAX_TOKENS_PER_REQUEST = 1_000_000
 GEMINI_MAX_AUDIO_DURATION_HOURS = 8.4
 GEMINI_RPM = 15  # Requests per minute

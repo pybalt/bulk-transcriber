@@ -8,6 +8,7 @@ import logging
 from pathlib import Path
 from config import (
     GOOGLE_API_KEY,
+    GEMINI_MODEL,
     MAX_RETRIES,
     RETRY_BASE_DELAY,
     RETRY_MAX_DELAY,
@@ -90,7 +91,7 @@ Audio:"""
             # Generar transcripción
             logger.info("Generando transcripción...")
             response = client.models.generate_content(
-                model='gemini-2.5-flash',
+                model=GEMINI_MODEL,
                 contents=[prompt, uploaded_file]
             )
             
@@ -187,7 +188,7 @@ def test_gemini_connection() -> bool:
         
         # Hacer una request simple
         response = client.models.generate_content(
-            model='gemini-2.5-flash',
+            model=GEMINI_MODEL,
             contents="Hola, ¿puedes responder con 'OK'?"
         )
         
